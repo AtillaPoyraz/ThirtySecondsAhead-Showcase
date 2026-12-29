@@ -6,7 +6,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Proje%20Tan%C4%B1t%C4%B1m%C4%B1-345995?style=for-the-badge)
 
-[English](README.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Geliştirme günlüğü](DEVLOG.tr.md)
 
 </div>
 
