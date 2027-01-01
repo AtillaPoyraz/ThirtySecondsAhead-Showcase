@@ -25,15 +25,15 @@ The prototype uses Unreal Engine 5 Blueprints to separate player interactions, g
 | System | Current prototype |
 | --- | --- |
 | Player interaction | Reusable interaction component and interfaces for environmental objects. |
-| Security doors | Dedicated visual interface and animated door Blueprint, extending the original interaction prototype. |
+| Security doors | Animated security doors, a dedicated lock-control panel and three-state visual indicators. |
 | Environmental controls | Interactive power-control prototype connected to gameplay state. |
-| Visual feedback | Security-camera and CRT-style monitor prototypes; coordinated visual updates. |
-| World-state management | Centralized state coordination with synchronized environmental changes. |
-| Atmospheric elements | New character and material prototype integrated into the shared state workflow. |
+| Visual feedback | Security-camera feed, CRT monitor overlay, analog visual effects and coordinated visual updates. |
+| World-state management | Centralized state coordination that responds to player interactions and synchronizes environmental changes. |
+| Atmospheric elements | Atmospheric character and material prototype, security-glass and window-frame materials. |
 
 ### Latest milestone — 1 January 2027
 
-Animated security doors and synchronization improvements have been committed, together with updates to the prototype map and supporting Blueprints. This is an important step from basic interaction logic toward a cohesive playable sequence. The visual layout is still a test environment, not the final level.
+The day's two latest source updates extend the security-door lock controls and CRT monitor's analog presentation. New status indicators, a monitor overlay and environmental materials advance the gameplay logic and visual feedback together. The map is still a development test environment, not the final level.
 
 The systems are documented at a high level to preserve the game's original gameplay reveal and story.
 

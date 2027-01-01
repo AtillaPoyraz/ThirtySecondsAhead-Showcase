@@ -25,15 +25,15 @@ Prototip, oyuncu etkileşimlerini, oyun durumu koordinasyonunu ve görsel sunumu
 | Sistem | Güncel prototip |
 | --- | --- |
 | Oyuncu etkileşimi | Çevresel nesneler için yeniden kullanılabilir etkileşim bileşeni ve arayüzleri. |
-| Güvenlik kapıları | İlk etkileşim prototipini genişleten ayrı görsel arayüz ve animasyonlu kapı Blueprint'i. |
+| Güvenlik kapıları | Animasyonlu güvenlik kapıları, ayrı kilit kontrol paneli ve üç durumlu görsel göstergeler. |
 | Çevresel kontroller | Oyun durumuyla bağlantılı etkileşimli güç kontrolü prototipi. |
-| Görsel geri bildirim | Güvenlik kamerası ve CRT tarzı monitör prototipleri; uyumlu görsel güncellemeler. |
-| Dünya durumu yönetimi | Çevresel değişiklikleri senkronize eden merkezi durum koordinasyonu. |
-| Atmosfer öğeleri | Ortak oyun durumu akışına entegre edilen yeni karakter ve materyal prototipi. |
+| Görsel geri bildirim | Güvenlik kamerası, CRT monitör arayüz katmanı, analog görsel efektler ve uyumlu görsel güncellemeler. |
+| Dünya durumu yönetimi | Oyuncu etkileşimlerine yanıt veren, çevresel değişiklikleri senkronize eden merkezi durum koordinasyonu. |
+| Atmosfer öğeleri | Atmosferik karakter ve materyal prototipi, güvenlik camı ve pencere çerçevesi materyalleri. |
 
 ### Son kilometre taşı — 1 Ocak 2027
 
-Animasyonlu güvenlik kapıları ve senkronizasyon geliştirmeleri; prototip haritası ve destekleyici Blueprint güncellemeleriyle birlikte kaynak depoya gönderildi. Temel etkileşim mantığından bütünleşik, oynanabilir bir akışa ilerliyoruz. Görsel yerleşim hâlâ test ortamıdır; nihai seviye tasarımı değildir.
+Günün son iki kaynak güncellemesi güvenlik kapılarının kilit kontrolünü ve CRT monitörün analog görsel sunumunu geliştirdi. Yeni durum göstergeleri, monitör arayüz katmanı ve çevresel materyallerle oynanış mantığı ve görsel geri bildirim birlikte ilerliyor. Harita hâlâ geliştirme amaçlı test ortamıdır; nihai seviye tasarımı değildir.
 
 Oyunun özgün oynanış sürprizini ve hikâyesini korumak için sistemler genel düzeyde belgeleniyor.
 

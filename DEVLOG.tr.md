@@ -2,6 +2,20 @@
 
 [Proje tanıtımı](README.tr.md) · [English](DEVLOG.md)
 
+## 1 Ocak 2027 — Etkileşimli kontroller ve analog monitör sunumu
+
+Günün iki yeni geliştirme push'u, prototipin etkileşim kontrollerini ve atmosferik görsel geri bildirimlerini genişletiyor.
+
+- **Kapı kilidi etkileşimi:** yeşil, kırmızı ve pasif durum göstergesi materyallerine sahip ayrı bir kilit kontrol paneli eklendi; merkezi dünya durumu koordinasyonu oyuncu etkileşimlerine göre güncellendi.
+- **CRT monitör:** ayrı bir arayüz katmanı ve aydınlatmadan bağımsız (unlit) seçeneği de içeren katman materyalleri eklendi; analog ekran sunumu geliştirildi.
+- **Çevresel materyaller:** güvenlik camı ve pencere çerçevesi materyalleri eklendi; prototip haritası güncellendi.
+
+**Mühendislik odağı:** Kontrol mantığını, durum göstergelerini ve görsel sunumu birbirinden ayırmak. Monitör oyun içi okunabilir bir arayüz olarak geliştirilirken etkileşimli kontroller, bulmaca kurallarını açıklamadan daha anlaşılır durum geri bildirimi sunuyor.
+
+**Doğrulama:** Her iki özel kaynak commit'i ve değişen varlıklar incelendi. Bu kayıt için Unreal Engine çalışma zamanı, farklı donanımlarda görsel kalite ve uçtan uca oynanış regresyonu bağımsız olarak test edilmedi.
+
+**Sonraki adımlar:** Tekrarlanan kilit etkileşimlerini ve durum tutarlılığını doğrulamak, monitör okunabilirliği ve analog efektleri iyileştirmek, çevresel görsel çalışmalar ve bütünleşik oynanış testlerini sürdürmek. Nihai seviye tasarımı ve hikâye gizli tutuluyor.
+
 ## 1 Ocak 2027 — Animasyonlu etkileşim ve senkronize dünya durumu
 
 2027'nin ilk geliştirme push'u, mevcut oynanış prototipini temel kapı etkileşiminin ötesine taşıyor.

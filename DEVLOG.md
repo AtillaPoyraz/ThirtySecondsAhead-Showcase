@@ -2,6 +2,20 @@
 
 [Project overview](README.md) · [Türkçe](DEVLOG.tr.md)
 
+## 1 January 2027 — Interactive controls and analog monitor presentation
+
+Two further development pushes expand the prototype's interaction controls and atmospheric visual feedback.
+
+- **Door-lock interaction:** added a dedicated lock-control panel with green, red and inactive indicator materials; updated centralized world-state coordination to respond to player actions.
+- **CRT monitor:** introduced a dedicated overlay widget and separate overlay materials, including an unlit variant, and refined the analog screen presentation.
+- **Environmental materials:** added security-glass and window-frame materials while updating the prototype map.
+
+**Engineering focus:** Keep control logic, state indicators and visual presentation separate. The monitor becomes a more readable in-world interface, while interactive controls provide clearer state feedback without revealing the underlying puzzle rules.
+
+**Verification:** Both private source commits and their changed assets were inspected. Unreal Engine runtime, visual quality on different hardware and end-to-end gameplay regression were not independently tested for this entry.
+
+**Next steps:** Verify repeated lock interactions and state consistency, refine monitor readability and analog effects, and continue environmental polish and integrated playtesting. Final level design and story remain private.
+
 ## 1 January 2027 — Animated interaction and synchronized world state
 
 The first development push of 2027 advances the existing gameplay prototype beyond basic door interaction.
