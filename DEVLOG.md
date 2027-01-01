@@ -2,6 +2,20 @@
 
 [Project overview](README.md) · [Türkçe](DEVLOG.tr.md)
 
+## 1 January 2027 — Event-driven visual feedback (end-of-day milestone)
+
+The fourth source commit of the day refines the relationship between the game's state-coordination system and the CRT monitor.
+
+- Added change detection to the underlying state-coordination workflow.
+- Introduced an event-driven glitch effect on the monitor, associating visual feedback with detected state changes rather than presenting it as a purely decorative effect.
+- Updated the connected monitor and central coordination Blueprints.
+
+**Engineering focus:** Event-driven feedback connects presentation to a meaningful gameplay state change while keeping visual responsibilities separate from the underlying rules. The effect's timing, transitions and repeated interactions remain areas for playtesting.
+
+**Verification:** The final source commit and its two modified Blueprint assets were inspected. Exact effect timing and runtime behavior were not independently measured or executed in this documentation update.
+
+**Day summary:** Four source commits advanced animated doors, environmental controls, CRT presentation and event-driven visual feedback. The prototype remains a development environment; story, puzzle rules and final level design are not disclosed.
+
 ## 1 January 2027 — Interactive controls and analog monitor presentation
 
 Two further development pushes expand the prototype's interaction controls and atmospheric visual feedback.

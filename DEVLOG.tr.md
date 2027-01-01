@@ -2,6 +2,20 @@
 
 [Proje tanıtımı](README.tr.md) · [English](DEVLOG.md)
 
+## 1 Ocak 2027 — Olay tabanlı görsel geri bildirim (gün sonu kilometre taşı)
+
+Günün dördüncü kaynak commit'i, oyunun merkezi durum koordinasyonuyla CRT monitör arasındaki ilişkiyi geliştiriyor.
+
+- Durum koordinasyonu iş akışına değişiklik algılama eklendi.
+- Monitöre olay tabanlı bir görüntü bozulması (glitch) efekti kazandırıldı; görsel geri bildirim yalnızca dekoratif bir efekt olmaktan çıkarak algılanan durum değişiklikleriyle ilişkilendirildi.
+- Birbirine bağlı monitör ve merkezi koordinasyon Blueprint'leri güncellendi.
+
+**Mühendislik odağı:** Olay tabanlı geri bildirim, görsel sunumu anlamlı bir oyun durumu değişikliğiyle ilişkilendirirken görsel sorumlulukları temel kurallardan ayrı tutar. Efektin zamanlaması, geçişleri ve tekrarlanan etkileşimleri oynanış testlerinin konusu olmaya devam ediyor.
+
+**Doğrulama:** Son kaynak commit'i ve değiştirilen iki Blueprint varlığı incelendi. Bu dokümantasyon güncellemesinde efektin kesin süresi ve çalışma zamanı davranışı bağımsız olarak ölçülmedi veya çalıştırılmadı.
+
+**Gün özeti:** Dört kaynak commit'iyle animasyonlu kapılar, çevresel kontroller, CRT sunumu ve olay tabanlı görsel geri bildirim geliştirildi. Prototip geliştirme amaçlıdır; hikâye, bulmaca kuralları ve nihai seviye tasarımı açıklanmaz.
+
 ## 1 Ocak 2027 — Etkileşimli kontroller ve analog monitör sunumu
 
 Günün iki yeni geliştirme push'u, prototipin etkileşim kontrollerini ve atmosferik görsel geri bildirimlerini genişletiyor.

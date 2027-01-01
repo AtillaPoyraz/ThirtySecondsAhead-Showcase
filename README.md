@@ -27,19 +27,19 @@ The prototype uses Unreal Engine 5 Blueprints to separate player interactions, g
 | Player interaction | Reusable interaction component and interfaces for environmental objects. |
 | Security doors | Animated security doors, a dedicated lock-control panel and three-state visual indicators. |
 | Environmental controls | Interactive power-control prototype connected to gameplay state. |
-| Visual feedback | Security-camera feed, CRT monitor overlay, analog visual effects and coordinated visual updates. |
-| World-state management | Centralized state coordination that responds to player interactions and synchronizes environmental changes. |
+| Visual feedback | Security-camera feed, CRT monitor overlay, analog effects and event-driven glitch feedback. |
+| World-state management | Centralized coordination that responds to player interactions, detects state changes and synchronizes environmental conditions. |
 | Atmospheric elements | Atmospheric character and material prototype, security-glass and window-frame materials. |
 
 ### Latest milestone — 1 January 2027
 
-The day's two latest source updates extend the security-door lock controls and CRT monitor's analog presentation. New status indicators, a monitor overlay and environmental materials advance the gameplay logic and visual feedback together. The map is still a development test environment, not the final level.
+Four source commits today advanced animated doors, lock controls, CRT analog presentation and event-driven glitch feedback. The final update connects state-change detection to the monitor's visual response. The map is still a development test environment, not the final level.
 
 The systems are documented at a high level to preserve the game's original gameplay reveal and story.
 
 ## Development status
 
-Active gameplay prototyping. The latest source commit contains the updated Blueprint and map assets; full runtime regression, final visuals and release readiness are not established by this showcase. No release date or final feature list has been announced.
+Active gameplay prototyping. The final source commit of the day updated two Blueprint assets; full runtime regression, final visuals and release readiness are not established by this showcase. No release date or final feature list has been announced.
 
 ## About this repository
 
