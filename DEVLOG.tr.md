@@ -2,6 +2,22 @@
 
 [Proje tanıtımı](README.tr.md) · [English](DEVLOG.md)
 
+## 1 Ocak 2027 — Animasyonlu etkileşim ve senkronize dünya durumu
+
+2027'nin ilk geliştirme push'u, mevcut oynanış prototipini temel kapı etkileşiminin ötesine taşıyor.
+
+- Güvenlik kapısının ayrı görsel kontrol yapısı animasyonla geliştirildi ve ortak oyun durumuyla etkileşimi güncellendi.
+- Dünya durumu koordinasyonu ve ilgili görsel senkronizasyon bileşenleri iyileştirildi.
+- Yeni bir atmosferik karakter ve materyal prototipi geliştirme ortamına entegre edildi.
+- Bağlantılı Blueprint varlıklarıyla birlikte prototip haritası güncellendi.
+- Önceki çevresel güç kontrolü, izleme arayüzleri ve modüler etkileşim bileşenleri üzerine inşa edildi.
+
+**Mühendislik odağı:** Etkileşimli bir nesne değiştiğinde mantıksal durumu ve görsel geri bildirimi tutarlı tutmak. Kapı, çevresel kontrol ve sunum sorumluluklarını birbirinden ayırmak.
+
+**Doğrulama:** Son private kaynak commit'i ve değiştirilen Blueprint/harita varlıkları incelendi. Commit uygulama ilerlemesini gösterir, kapsamlı çalışma zamanı regresyonunun tamamlandığını kanıtlamaz. Bu dokümantasyon güncellemesinde ikili Blueprint grafikleri bağımsız olarak çalıştırılmadı.
+
+**Sonraki adımlar:** Tekrarlanan etkileşimleri, animasyon durumunu ve senkronize görselleri farklı oynanış koşullarında doğrulamak; test yerleşimini nihai seviye tasarımıyla değiştirmeden önce atmosfer ve performans üzerinde çalışmaya devam etmek. Hikâye ayrıntıları ve özgün bulmaca çözümleri paylaşılmaz.
+
 ## 29 Aralık 2026 — İlk oynanış prototipinin geliştirilmesi
 
 Unreal Engine 5 üzerinde geliştirme devam ediyor. İlk aşamada görsel cilaya veya nihai seviye yerleşimine geçmeden önce güvenilir bir oynanış temeli kurmaya odaklanılıyor.
